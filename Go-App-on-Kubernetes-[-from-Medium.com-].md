@@ -1,0 +1,1 @@
+https://medium.com/@m.sedrowski/run-your-first-application-on-kubernetes-e54d5194e84b
