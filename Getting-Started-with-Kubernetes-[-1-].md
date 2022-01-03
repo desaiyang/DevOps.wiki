@@ -1,0 +1,1 @@
+https://openliberty.io/guides/kubernetes-intro.html#getting-started
