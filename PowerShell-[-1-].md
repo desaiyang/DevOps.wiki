@@ -1,0 +1,9 @@
+# STEPS TO MAKE YOUR POWERSHELL WORK IN YOUR COMPUTER 
+
+### STEP 1:
+
+![powershell first step](https://github.com/desaiyang/DevOps/blob/main/powershell-01.png)
+
+### STEP 2:
+
+https://github.com/desaiyang/DevOps/blob/main/powershell-1.png
