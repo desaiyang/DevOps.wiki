@@ -6,4 +6,4 @@
 
 ### STEP 2:
 
-https://github.com/desaiyang/DevOps/blob/main/powershell-1.png
+![powershell second step](https://github.com/desaiyang/DevOps/blob/main/powershell-1.png)
