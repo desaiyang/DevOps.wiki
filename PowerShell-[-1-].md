@@ -10,5 +10,7 @@ Right Click on PowerShell Icon and Pin to Start and TaskBar.
 
 ![powershell second step](https://github.com/desaiyang/DevOps/blob/main/powershell-1.png)
 
-STEP 3:
+### STEP 3:
 Right Click on PowerShell Icon in TaskBar and Run as Administrator
+
+![powershell third step](https://github.com/desaiyang/DevOps/blob/main/PowerShell/powershell-2.png)
