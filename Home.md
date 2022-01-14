@@ -7,5 +7,3 @@ Welcome to the DevOps wiki!
 [Go App on Kubernetes](https://github.com/desaiyang/DevOps/wiki/Go-App-on-Kubernetes-%5B-from-Medium.com-%5D)
 
 [ImagePullBackOff/ErrImagePull](https://github.com/desaiyang/DevOps/wiki/k8s---imagePullPolicy-%5B-to-fix-ImagePullBackOff-ErrImagePull-%5D)
-
-![PowerShell [ 1 ]](https://github.com/desaiyang/DevOps/wiki/PowerShell-%5B-1-%5D)
