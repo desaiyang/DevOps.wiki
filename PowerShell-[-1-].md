@@ -1,9 +1,3 @@
-finally when i execute my powershell ...i know why i get my hostname displayed ... i might be on 100s of VMs ... i need this script..
-now you & my teacher can ... F .... O .... F ....
-PS F:\backup-f\inputs\powershell> .\myfirst-powershell.ps1
------------------------------------------------------------------
-
-These are BEFORE ... [ trust me ... i have to go thru these steps ]
 
 # STEPS TO MAKE YOUR POWERSHELL WORK IN YOUR COMPUTER 
 
